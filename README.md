@@ -1,96 +1,53 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9933,50:FFFFFF,100:138808&height=250&section=header&text=%20Abhishek%20Kumar%20Singh&fontSize=45&fontColor=000000&animation=fadeIn&fontAlignY=40" />
+  <a href="https://github.com/abhishek027aks?tab=repositories">Projects</a> &nbsp; · &nbsp;
+  <a href="https://www.youtube.com/@aksjobs027">YouTube</a> &nbsp; · &nbsp;
+  <a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/tag/v1.0.2">ADM 1.0.2</a> &nbsp; · &nbsp;
+  <a href="https://github.com/abhishek027aks/abhishek027aks/issues/new">Feedback</a>
 </p>
 
-<h1 align="center">Hi 👋, I'm Abhishek Kumar Singh</h1>
+![Abhishek Kumar Singh, BCA student and web developer in Uttar Pradesh, India](assets/profile.svg)
 
-<h3 align="center">
-🇮🇳 BCA Student | Diploma (Electrical Engineering) | ITI (Electrical Engineering) | Web Developer | Tech Enthusiast
-</h3>
+<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=abhishek027aks&amp;label=Profile%20Views&amp;color=087e60&amp;style=flat-square"></p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abhishek027aks&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-</p>
+## About me
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile!;BCA+Student;Web+Developer;Tech+Enthusiast;Building+Campus+Market;Always+Learning+New+Things" />
-</p>
+I started in electrical engineering and now study computer applications. I build tools for problems I see around me, from finding second-hand textbooks on campus to resuming a large download after a connection drops.
 
----
+Right now I'm working on **AKS Download Manager** for Windows and learning more about full-stack development with PHP, JavaScript and MySQL.
 
-# 👨‍💻 About Me
+![Six AKS projects for Windows, web and mobile](assets/projects.svg)
 
-- 🎓 Pursuing **Bachelor of Computer Applications (BCA)**
-- ⚡ Completed **ITI in Electrical Engineering**
-- 🔌 Completed **Diploma in Electrical Engineering**
-- 💻 Passionate About **Web Development**
-- 🌱 Currently Learning **PHP, MySQL, JavaScript & Full Stack Development**
-- 🚀 Building **Campus Market**
-- 📍 Uttar Pradesh, India 🇮🇳
-- 🎯 Goal: Become a Professional Software Developer
-- ⚡ Fun Fact: I Love Coding, Technology & Building Useful Projects
+## Featured projects
 
----
+| Project | What you can do |
+| --- | --- |
+| [AKS Download Manager](https://github.com/abhishek027aks/AKS-Download-Manager) | Resume downloads and extract audio from local videos. [Download for Windows](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.2/ADM_Setup.exe) |
+| [Campus Market](https://github.com/abhishek027aks/Campus-Market) | Buy and sell books, notes and laptops with other students. |
+| [SmartCampus One](https://github.com/abhishek027aks/smartcampus-one) | Manage college timetables and attendance. |
+| [AKS MediCare Pro](https://github.com/abhishek027aks/AKS-MediCare-Pro) | Manage clinic records offline. |
+| [AKS WorkerTrack](https://github.com/abhishek027aks/AKS-WorkerTrack) | Track work for contractor teams with an offline Flutter app. |
+| [AKS VisionX](https://github.com/abhishek027aks/AKS-VisionX) | Monitor camera feeds and manage video recordings. |
 
-# 📚 Education
+## Tech stack
 
-| Qualification | Stream |
-|--------------|---------|
-| 🎓 BCA | Bachelor of Computer Applications |
-| 🔌 Diploma | Electrical Engineering |
-| ⚡ ITI | Electrical Engineering |
+![HTML, CSS, JavaScript, PHP, MySQL, Python, Dart, Flutter, Git, GitHub and VS Code](https://skillicons.dev/icons?i=html,css,js,php,mysql,python,dart,flutter,git,github,vscode&perline=11)
 
----
+**Web** &nbsp; HTML · CSS · JavaScript · PHP · MySQL<br>
+**Desktop and mobile** &nbsp; Python · PySide6 · QML · Dart · Flutter<br>
+**Tools** &nbsp; Git · GitHub · VS Code · FFmpeg
 
-# 🛠️ Tech Stack
+## GitHub activity
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git,github,vscode" />
-</p>
+![52 weeks ending 18 December 2026. 251 contributions across 50 active days, with 24 on the busiest day.](assets/activity.svg)
 
----
+[View my latest contributions](https://github.com/abhishek027aks#js-contribution-activity) · [Browse all repositories](https://github.com/abhishek027aks?tab=repositories)
 
-# 📊 GitHub Stats
+![Education. Currently pursuing BCA. Completed a Diploma and ITI in Electrical Engineering.](assets/education.svg)
 
-<p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=abhishek027aks&show_icons=true&theme=tokyonight"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek027aks&layout=compact&theme=tokyonight"/>
-</p>
+## Let's connect
 
----
+I'm interested in collaborating on student tools, Windows apps and offline software. You can also find me on [YouTube](https://www.youtube.com/@aksjobs027).
 
-# 🔥 GitHub Streak
+[![Suggest a project or share feedback in a public GitHub issue](assets/feedback.svg)](https://github.com/abhishek027aks/abhishek027aks/issues/new?title=Project%20suggestion)
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=abhishek027aks&theme=tokyonight"/>
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=abhishek027aks&theme=tokyonight&no-frame=true&row=1&column=7"/>
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek027aks&theme=tokyo-night"/>
-</p>
-
----
-
-<h3 align="center">
-⭐ Code • Learn • Build • Repeat ⭐
-</h3>
-
-<h3 align="center">
-🚀 Thanks For Visiting My Profile 🚀
-</h3>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9933,50:FFFFFF,100:138808&height=120&section=footer"/>
-</p>
+Feedback is public. Please leave out personal details, private download links and passwords.
