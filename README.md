@@ -6,8 +6,8 @@
 </p>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile.svg#still">
-  <img width="100%" src="assets/profile.svg" alt="Abhishek Kumar Singh · BCA student and web developer">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/profile.svg#still">
+  <img width="100%" src="assets/motion/profile.svg" alt="Abhishek Kumar Singh · BCA student and web developer">
 </picture>
 
 <p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=abhishek027aks&amp;label=Profile%20Views&amp;color=087e60&amp;style=flat-square"></p>
@@ -19,8 +19,8 @@ I started in electrical engineering and now study computer applications. I build
 Right now I'm working on **AKS Download Manager** for Windows and learning more about full-stack development with PHP, JavaScript and MySQL.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects.svg#still">
-  <img width="100%" src="assets/projects.svg" alt="Six AKS projects for Windows, web and mobile">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/projects.svg#still">
+  <img width="100%" src="assets/motion/projects.svg" alt="Six AKS projects for Windows, web and mobile">
 </picture>
 
 ## Featured projects
@@ -56,8 +56,8 @@ I'm interested in collaborating on student tools, Windows apps and offline softw
 
 <a href="https://github.com/abhishek027aks/abhishek027aks/issues/new?title=Project%20suggestion">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/feedback.svg#still">
-  <img width="100%" src="assets/feedback.svg" alt="Share feedback in a public GitHub issue">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/feedback.svg#still">
+  <img width="100%" src="assets/motion/feedback.svg" alt="Share feedback in a public GitHub issue">
 </picture>
 </a>
 
