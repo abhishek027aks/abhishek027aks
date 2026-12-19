@@ -52,10 +52,9 @@ Right now I'm working on **AKS Download Manager** for Windows and learning more 
 
 ## Let's connect
 
-I'm interested in collaborating on student tools, Windows apps and offline software. You can also find me on [YouTube](https://youtube.com/@jobsinfowithaks?si=P4RFQrBYl3nxfqSo).
+I'm interested in collaborating on student tools, Windows apps and offline software. You can also find me on [YouTube JOBS INFO WITH AKS](https://youtube.com/@jobsinfowithaks?si=P4RFQrBYl3nxfqSo).
 
-[YouTube](https://youtube.com/@techexpertaksofficial?si=TWiNYMlOl2lod5LS).
-
+[YouTube TECH EXPERT AKS](https://youtube.com/@techexpertaksofficial?si=TWiNYMlOl2lod5LS).
 
 <a href="https://github.com/abhishek027aks/abhishek027aks/issues/new?title=Project%20suggestion">
 <picture>
