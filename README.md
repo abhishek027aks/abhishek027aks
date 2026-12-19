@@ -56,6 +56,9 @@ I'm interested in collaborating on student tools, Windows apps and offline softw
 
 [YouTube TECH EXPERT AKS](https://youtube.com/@techexpertaksofficial?si=TWiNYMlOl2lod5LS).
 
+[Linkdin] (https://www.linkedin.com/in/abhishek-kr-singh-7124a8200?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+
+
 <a href="https://github.com/abhishek027aks/abhishek027aks/issues/new?title=Project%20suggestion">
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/feedback.svg#still">
